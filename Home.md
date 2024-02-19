@@ -1,1 +1,1 @@
-Welcome to the PacMan--RetroRush wiki!
+## Welcome to the PacMan--RetroRush wiki!
