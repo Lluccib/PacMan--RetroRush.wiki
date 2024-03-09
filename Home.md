@@ -15,7 +15,7 @@ In Pac-Man, players control a character named Pac-Man, a yellow, circular creatu
 # Team members
 # Index
 
-[1. General Analysis](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis)
+[1. General Analysis](https://github.com/Lluccib/PacMan--RetroRush/wiki/1.-General-Analysis)
 * [Contents](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#contents)
 * [Genre](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#genre)
 * [Similar games](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#similar-games)
