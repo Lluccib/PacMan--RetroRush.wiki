@@ -31,10 +31,10 @@ In Pac-Man, players control a character named Pac-Man, a yellow, circular creatu
 
 
 [3. UI](https://github.com/Lluccib/PacMan--RetroRush/wiki/3.-UI)
-* [Contents](https://github.com/Festuk-Games/Shinobi/wiki/3.-UI#contents)
+* [Contents](https://github.com/Lluccib/PacMan--RetroRush/wiki/3.-UI#page-content)
 * [Workflow of menus](https://github.com/Festuk-Games/Shinobi/wiki/3.-UI#workflow-of-menus)
-* [HUD analysis](https://github.com/Festuk-Games/Shinobi/wiki/3.-UI#hud-analysis)
-* [UI Sprite Sheet](https://github.com/Festuk-Games/Shinobi/wiki/3.-UI#hud-analysis)
+* [HUD analysis](https://github.com/Lluccib/PacMan--RetroRush/wiki/3.-UI#game-workflow)
+* [UI Sprite Sheet](https://github.com/Lluccib/PacMan--RetroRush/wiki/3.-UI#game-start)
 
 
 [4. Audio](https://github.com/Lluccib/PacMan--RetroRush/wiki/4.-Audio)
