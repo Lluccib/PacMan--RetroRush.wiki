@@ -22,7 +22,7 @@ In Pac-Man, players control a character named Pac-Man, a yellow, circular creatu
 * [Technical Profile](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#technical-profile)
 
 
-[2. Design](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design)
+[2. Design](https://github.com/Lluccib/PacMan--RetroRush/wiki/2.-Design)
 * [Contents](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#contents)
 * [Narrative structure](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#narrative-structure)
 * [Level Analysis](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#level-analysis)
