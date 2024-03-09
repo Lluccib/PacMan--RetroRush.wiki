@@ -13,4 +13,38 @@ In Pac-Man, players control a character named Pac-Man, a yellow, circular creatu
 <img src="https://github.com/Lluccib/PacMan--RetroRush/blob/main/Imatges/GameOver.png" width="350" height="490"></div>
 
 # Team members
-# Sections Index
+# Index
+
+[1. General Analysis](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis)
+* [Contents](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#contents)
+* [Genre](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#genre)
+* [Similar games](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#similar-games)
+* [Technical Profile](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#technical-profile)
+
+
+[2. Design](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design)
+* [Contents](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#contents)
+* [Narrative structure](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#narrative-structure)
+* [Level Analysis](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#level-analysis)
+* [Gameplay](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#gameplay)
+
+
+[3. UI](https://github.com/Festuk-Games/Shinobi/wiki/3.-UI)
+* [Contents](https://github.com/Festuk-Games/Shinobi/wiki/3.-UI#contents)
+* [Workflow of menus](https://github.com/Festuk-Games/Shinobi/wiki/3.-UI#workflow-of-menus)
+* [HUD analysis](https://github.com/Festuk-Games/Shinobi/wiki/3.-UI#hud-analysis)
+
+
+[4. Audio](https://github.com/Festuk-Games/Shinobi/wiki/4.-Audio)
+* [Contents](https://github.com/Festuk-Games/Shinobi/wiki/4.-Audio#contents)
+* [Audio files](https://github.com/Festuk-Games/Shinobi/wiki/4.-Audio#music)
+* [Music](https://github.com/Festuk-Games/Shinobi/wiki/4.-Audio#music)
+
+
+[5. Art](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art)
+* [Contents](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#contents)
+* [Mood analysis](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#mood-analysis)
+* [Sprites](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#sprites)
+
+
+[6. References](https://github.com/Festuk-Games/Shinobi/wiki/6.-References)
