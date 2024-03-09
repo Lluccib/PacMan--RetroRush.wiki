@@ -15,20 +15,19 @@ In Pac-Man, players control a character named Pac-Man, a yellow, circular creatu
 # Team members
 # Index
 
-[1. General Analysis](https://github.com/Lluccib/PacMan--RetroRush/wiki/1.-General-Analysis)
+[1. General Analysis](https://github.com/Lluccib/PacMan--RetroRush/wiki/1.-General-Analysis#page-content)
 * [Contents](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#contents)
-* [Genre](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#genre)
-* [Similar games](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#similar-games)
-* [Technical Profile](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#technical-profile)
-* [History of the game](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#technical-profile)
+* [Genre](https://github.com/Lluccib/PacMan--RetroRush/wiki/1.-General-Analysis#genre)
+* [Similar games](https://github.com/Lluccib/PacMan--RetroRush/wiki/1.-General-Analysis#similar-games)
+* [Technical Profile](https://github.com/Lluccib/PacMan--RetroRush/wiki/1.-General-Analysis#technical-profile)
+* [History of the game](https://github.com/Lluccib/PacMan--RetroRush/wiki/1.-General-Analysis#history-of-the-game)
 
 
 [2. Design](https://github.com/Lluccib/PacMan--RetroRush/wiki/2.-Design)
-* [Contents](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#contents)
-* [Background of the VideoGame](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#narrative-structure)
-* [Narrative structure](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#narrative-structure)
-* [Level Analysis](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#level-analysis)
-* [Gameplay](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#gameplay)
+* [Contents](https://github.com/Lluccib/PacMan--RetroRush/wiki/2.-Design#page-content)
+* [Background of the VideoGame](https://github.com/Lluccib/PacMan--RetroRush/wiki/2.-Design#background-of-the-videogame)
+* [Level Analysis](https://github.com/Lluccib/PacMan--RetroRush/wiki/2.-Design#level-analysis)
+* [Gameplay](https://github.com/Lluccib/PacMan--RetroRush/wiki/2.-Design#gameplay)
 
 
 [3. UI](https://github.com/Lluccib/PacMan--RetroRush/wiki/3.-UI)
