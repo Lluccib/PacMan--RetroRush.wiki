@@ -1,5 +1,6 @@
 # Retro Rush Project 1: First Resort
 ![](https://github.com/Lluccib/PacMan--RetroRush/blob/main/Imatges/Logo.jpg)
+_Retro Rush Logo_
 # Team Members Photo
 # Pac-Man
 Pac-Man is a classic and iconic arcade video game that was first released in 1980. It was created by Namco, a Japanese video game company. The game was designed by Toru Iwatani and quickly became one of the most popular and enduring video games in history.
