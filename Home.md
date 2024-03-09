@@ -47,4 +47,4 @@ In Pac-Man, players control a character named Pac-Man, a yellow, circular creatu
 * [Sprites](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#sprites)
 
 
-[6. References](https://github.com/Festuk-Games/Shinobi/wiki/6.-References)
+[6. References](https://github.com/Lluccib/PacMan--RetroRush/wiki/6.-External-Links)
