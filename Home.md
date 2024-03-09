@@ -20,10 +20,12 @@ In Pac-Man, players control a character named Pac-Man, a yellow, circular creatu
 * [Genre](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#genre)
 * [Similar games](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#similar-games)
 * [Technical Profile](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#technical-profile)
+* [History of the game](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#technical-profile)
 
 
 [2. Design](https://github.com/Lluccib/PacMan--RetroRush/wiki/2.-Design)
 * [Contents](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#contents)
+* [Background of the VideoGame](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#narrative-structure)
 * [Narrative structure](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#narrative-structure)
 * [Level Analysis](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#level-analysis)
 * [Gameplay](https://github.com/Festuk-Games/Shinobi/wiki/2.-Design#gameplay)
@@ -33,6 +35,7 @@ In Pac-Man, players control a character named Pac-Man, a yellow, circular creatu
 * [Contents](https://github.com/Festuk-Games/Shinobi/wiki/3.-UI#contents)
 * [Workflow of menus](https://github.com/Festuk-Games/Shinobi/wiki/3.-UI#workflow-of-menus)
 * [HUD analysis](https://github.com/Festuk-Games/Shinobi/wiki/3.-UI#hud-analysis)
+* [UI Sprite Sheet](https://github.com/Festuk-Games/Shinobi/wiki/3.-UI#hud-analysis)
 
 
 [4. Audio](https://github.com/Lluccib/PacMan--RetroRush/wiki/4.-Audio)
@@ -45,6 +48,7 @@ In Pac-Man, players control a character named Pac-Man, a yellow, circular creatu
 * [Contents](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#contents)
 * [Mood analysis](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#mood-analysis)
 * [Sprites](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#sprites)
+* [Level Art](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#sprites)
 
 
 [6. References](https://github.com/Lluccib/PacMan--RetroRush/wiki/6.-External-Links)
