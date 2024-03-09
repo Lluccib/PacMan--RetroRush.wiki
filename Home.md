@@ -12,7 +12,6 @@ In Pac-Man, players control a character named Pac-Man, a yellow, circular creatu
 <div align='center'><img src="https://github.com/Lluccib/PacMan--RetroRush/blob/main/Imatges/FotoPacman.jpg" width="368" height="490">
 <img src="https://github.com/Lluccib/PacMan--RetroRush/blob/main/Imatges/Pac-man.jpg" width="350" height="490"></div>
 
-# Team members
 # Index
 
 [1. General Analysis](https://github.com/Lluccib/PacMan--RetroRush/wiki/1.-General-Analysis#page-content)
