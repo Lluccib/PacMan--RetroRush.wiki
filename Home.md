@@ -44,9 +44,9 @@ In Pac-Man, players control a character named Pac-Man, a yellow, circular creatu
 
 [5. Art](https://github.com/Lluccib/PacMan--RetroRush/wiki/5.-Art)
 * [Contents](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#contents)
-* [Mood analysis](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#mood-analysis)
-* [Sprites](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#sprites)
-* [Level Art](https://github.com/Festuk-Games/Shinobi/wiki/5.-Art#sprites)
+* [Mood analysis and Concept Art](https://github.com/Lluccib/PacMan--RetroRush/wiki/5.-Art#mood-analysis-and-concept-art)
+* [Sprites](https://github.com/Lluccib/PacMan--RetroRush/wiki/5.-Art#sprites)
+* [Level Art](https://github.com/Lluccib/PacMan--RetroRush/wiki/5.-Art#level-art)
 
 
 [6. References](https://github.com/Lluccib/PacMan--RetroRush/wiki/6.-External-Links)
