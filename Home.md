@@ -31,15 +31,16 @@ In Pac-Man, players control a character named Pac-Man, a yellow, circular creatu
 
 [3. UI](https://github.com/Lluccib/PacMan--RetroRush/wiki/3.-UI)
 * [Contents](https://github.com/Lluccib/PacMan--RetroRush/wiki/3.-UI#page-content)
-* [Workflow of menus](https://github.com/Festuk-Games/Shinobi/wiki/3.-UI#workflow-of-menus)
+* [Game Workflow](https://github.com/Lluccib/PacMan--RetroRush/wiki/3.-UI#game-workflow)
 * [HUD analysis](https://github.com/Lluccib/PacMan--RetroRush/wiki/3.-UI#game-workflow)
 * [UI Sprite Sheet](https://github.com/Lluccib/PacMan--RetroRush/wiki/3.-UI#game-start)
 
 
 [4. Audio](https://github.com/Lluccib/PacMan--RetroRush/wiki/4.-Audio)
-* [Contents](https://github.com/Festuk-Games/Shinobi/wiki/4.-Audio#contents)
-* [Audio files](https://github.com/Festuk-Games/Shinobi/wiki/4.-Audio#music)
-* [Music](https://github.com/Festuk-Games/Shinobi/wiki/4.-Audio#music)
+* [Contents](https://github.com/Lluccib/PacMan--RetroRush/wiki/4.-Audio#page-contents)
+* [Files](https://github.com/Festuk-Games/Shinobi/wiki/4.-Audio#music)
+* [Music](https://github.com/Lluccib/PacMan--RetroRush/wiki/4.-Audio#music)
+* [FX](https://github.com/Lluccib/PacMan--RetroRush/wiki/4.-Audio#music)
 
 
 [5. Art](https://github.com/Lluccib/PacMan--RetroRush/wiki/5.-Art)
