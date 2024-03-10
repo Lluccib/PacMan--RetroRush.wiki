@@ -36,15 +36,15 @@ In Pac-Man, players control a character named Pac-Man, a yellow, circular creatu
 [3. UI](https://github.com/Lluccib/PacMan--RetroRush/wiki/3.-UI)
 * [Contents](https://github.com/Lluccib/PacMan--RetroRush/wiki/3.-UI#page-content)
 * [Game Workflow](https://github.com/Lluccib/PacMan--RetroRush/wiki/3.-UI#game-workflow)
-* [HUD analysis](https://github.com/Lluccib/PacMan--RetroRush/wiki/3.-UI#game-workflow)
-* [UI Sprite Sheet](https://github.com/Lluccib/PacMan--RetroRush/wiki/3.-UI#game-start)
+* [HUD analysis](https://github.com/Lluccib/PacMan--RetroRush/wiki/3.-UI#hud-analysis)
+
 
 
 [4. Audio](https://github.com/Lluccib/PacMan--RetroRush/wiki/4.-Audio)
 * [Contents](https://github.com/Lluccib/PacMan--RetroRush/wiki/4.-Audio#page-contents)
 * [Files](https://github.com/Festuk-Games/Shinobi/wiki/4.-Audio#music)
 * [Music](https://github.com/Lluccib/PacMan--RetroRush/wiki/4.-Audio#music)
-* [FX](https://github.com/Lluccib/PacMan--RetroRush/wiki/4.-Audio#music)
+* [FX](https://github.com/Lluccib/PacMan--RetroRush/wiki/4.-Audio#fx)
 
 
 [5. Art](https://github.com/Lluccib/PacMan--RetroRush/wiki/5.-Art)
