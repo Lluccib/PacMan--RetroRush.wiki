@@ -18,8 +18,8 @@ In Pac-Man, players control a character named Pac-Man, a yellow, circular creatu
 
 # Index
 
-[1. General Analysis](https://github.com/Lluccib/PacMan--RetroRush/wiki/1.-General-Analysis#page-content)
-* [Contents](https://github.com/Festuk-Games/Shinobi/wiki/1.-General-Analysis#contents)
+[1. General Analysis](https://github.com/Lluccib/PacMan--RetroRush/wiki/1.-General-Analysis)
+* [Contents](https://github.com/Lluccib/PacMan--RetroRush/wiki/1.-General-Analysis#page-content)
 * [Genre](https://github.com/Lluccib/PacMan--RetroRush/wiki/1.-General-Analysis#genre)
 * [Similar games](https://github.com/Lluccib/PacMan--RetroRush/wiki/1.-General-Analysis#similar-games)
 * [Technical Profile](https://github.com/Lluccib/PacMan--RetroRush/wiki/1.-General-Analysis#technical-profile)
@@ -42,7 +42,7 @@ In Pac-Man, players control a character named Pac-Man, a yellow, circular creatu
 
 [4. Audio](https://github.com/Lluccib/PacMan--RetroRush/wiki/4.-Audio)
 * [Contents](https://github.com/Lluccib/PacMan--RetroRush/wiki/4.-Audio#page-contents)
-* [Files](https://github.com/Festuk-Games/Shinobi/wiki/4.-Audio#music)
+* [Files](https://github.com/Lluccib/PacMan--RetroRush/wiki/4.-Audio#files)
 * [Music](https://github.com/Lluccib/PacMan--RetroRush/wiki/4.-Audio#music)
 * [FX](https://github.com/Lluccib/PacMan--RetroRush/wiki/4.-Audio#fx)
 
