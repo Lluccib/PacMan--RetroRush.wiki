@@ -8,6 +8,10 @@ _Retro Rush Logo_
 <div align='center'><img src="https://github.com/Lluccib/PacMan--RetroRush/blob/main/Imatges/Grup/clau.png" width="350" height="390">
 <img src="https://github.com/Lluccib/PacMan--RetroRush/blob/main/Imatges/Grup/lluc.png" width="400" height="390"></div>
 
+* Lluc's github: https://github.com/Lluccib
+
+* Claudia's github: https://github.com/cla4d1a
+
 # Pac-Man
 Pac-Man is a classic and iconic arcade video game that was first released in 1980. It was created by Namco, a Japanese video game company. The game was designed by Toru Iwatani and quickly became one of the most popular and enduring video games in history.
 
